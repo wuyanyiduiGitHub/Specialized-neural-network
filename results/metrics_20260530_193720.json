@@ -1,0 +1,8 @@
+{
+  "our_model_physics_final_loss": 0.028872441440979217,
+  "our_model_language_final_loss": 0.016605415288358925,
+  "traditional_mlp_final_loss": 0.0382829800248146,
+  "polynomial_baseline_final_loss": 0.1211929555617914,
+  "improvement_over_mlp_percent": 56.62454887891308,
+  "improvement_over_poly_percent": 86.29836593110191
+}
